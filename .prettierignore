@@ -1,0 +1,7 @@
+// prettierignore is used to ignore the format for the specified files 
+*.env 
+.env
+
+/.vscode
+/node_modules
+./dist  // agar main kuch distribution related kar raha hu to vo bhi ignore karna usme bhi koi change mat karna 
